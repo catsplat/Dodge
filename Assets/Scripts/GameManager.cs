@@ -6,6 +6,9 @@ using System.Collections;
 public class GameManager : MonoBehaviour
 {
     bool gameHasEnded = false;
+    public void CompleteLevel(){
+        Debug.Log("Level Won");
+    }
     public Text gameOverText;
  public void EndGame(){
     if(gameHasEnded)
@@ -20,7 +23,7 @@ public class GameManager : MonoBehaviour
 }
 
 IEnumerator RestartAfterDelay(){
-    yield return new WaitForSeconds(2f);
+    yield return new WaitForSeconds(0.7f);
     
     if(gameOverText != null)
         gameOverText.text = "";
