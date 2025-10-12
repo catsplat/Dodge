@@ -6,8 +6,10 @@ using System.Collections;
 public class GameManager : MonoBehaviour
 {
     bool gameHasEnded = false;
+    public GameObject completeLevelUI;
     public void CompleteLevel(){
         Debug.Log("Level Won");
+        completeLevelUI.SetActive(true);
     }
     public Text gameOverText;
  public void EndGame(){
