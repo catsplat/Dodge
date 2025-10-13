@@ -66,6 +66,11 @@ We welcome feature suggestions! Please create an issue with:
 - Use camelCase for private fields and local variables
 - Add XML documentation for public methods
 - Use meaningful variable and method names
+- Place scripts in appropriate subdirectories:
+  - `Assets/Scripts/Player/` - Player-related scripts
+  - `Assets/Scripts/Game/` - Core game mechanics
+  - `Assets/Scripts/UI/` - User interface scripts
+  - `Assets/Scripts/Managers/` - Game management scripts
 
 ### Unity Best Practices
 - Use `[SerializeField]` for inspector-exposed fields
