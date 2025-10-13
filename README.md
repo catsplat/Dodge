@@ -37,11 +37,6 @@ cd Dodge
 
 **Dodge** is an engaging 3D endless runner where players control a character that automatically moves forward through increasingly challenging levels. The objective is to navigate through obstacles using precise timing and quick reflexes to achieve the highest possible score.
 
-### 🎯 Target Audience
-- **Game Developers** learning Unity 3D development
-- **Indie Game Enthusiasts** looking for quality endless runner games
-- **Students** studying game programming and design
-- **Unity Community** members seeking reference implementations
 
 ## ✨ Key Features
 
@@ -58,7 +53,6 @@ cd Dodge
 - **🔄 Game Over & Restart**: Automatic game over detection with restart functionality
 - **👥 Credits System**: Dedicated credits scene with proper attribution
 - **🚪 Level Completion**: Smooth transitions between levels
-- **🎵 Audio Integration**: Ready for sound effects and background music
 
 ### ⚙️ Technical Features
 - **🔧 Physics-Based Movement**: Realistic movement using Unity's Rigidbody system
@@ -66,8 +60,6 @@ cd Dodge
 - **💥 Collision Detection**: Precise obstacle collision detection and response
 - **🎨 Modern UI**: TextMeshPro integration for professional text rendering
 - **🔄 Scene Management**: Efficient scene loading and transitions
-- **📱 Cross-Platform**: Windows, Mac, and Linux support
-- **🎮 Input System**: Modern Unity Input System integration
 
 ## 🎯 How to Play
 
@@ -78,21 +70,6 @@ cd Dodge
 5. **🏆 Scoring**: Earn points based on distance traveled
 6. **📈 Progression**: Complete levels to advance to higher difficulties
 
-## 🔍 Keywords & Search Terms
-
-This project is optimized for the following search terms:
-- **Unity 3D Game Development**
-- **Endless Runner Game Tutorial**
-- **3D Game Programming**
-- **Unity Physics System**
-- **Game Development Learning**
-- **Indie Game Development**
-- **Unity Scripting Tutorial**
-- **3D Character Controller**
-- **Game Collision Detection**
-- **Unity Scene Management**
-- **Free Unity Games**
-- **Open Source Game Development**
 
 ## 🛠️ Technical Architecture
 
